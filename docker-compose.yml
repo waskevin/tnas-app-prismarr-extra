@@ -1,0 +1,8 @@
+services:
+  app:
+    image: shoshuo/prismarr:1.0.0
+    ports:
+      - "7070"
+    volumes:
+      - prismarr-data:/var/www/html/var/data
+    restart: unless-stopped
